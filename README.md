@@ -1,0 +1,1 @@
+Developed a SQL-based B2B Visitor Intent Analytics System to identify high-intent leads, analyze company engagement, track visitor behavior, and generate actionable sales and marketing insights through advanced reporting and business intelligence queries.
